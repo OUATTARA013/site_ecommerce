@@ -1,4 +1,5 @@
- {
+/* ===== BASE ===== */
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -53,7 +54,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
-
+/* ===== ACCUEIL ===== */
 .accueil {
   max-width: 100%;
   background: linear-gradient(135deg, #f7a021, #e67e00);
@@ -71,7 +72,7 @@ nav a:hover {
   margin-bottom: 25px;
 }
 
-
+/* ===== BOUTON ===== */
 .bouton {
   display: inline-block;
   background: #1e8f4e;
@@ -88,7 +89,7 @@ nav a:hover {
   transform: scale(1.05);
 }
 
-
+/* ===== MENU / PLATS ===== */
 .plats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -131,7 +132,7 @@ nav a:hover {
   margin-top: 10px;
 }
 
-
+/* ===== COMMANDER ===== */
 #commander {
   background: #fff3e0;
   max-width: 100%;
@@ -143,12 +144,12 @@ nav a:hover {
   margin-bottom: 25px;
 }
 
-
+/* ===== CONTACT ===== */
 #contact p {
   font-size: 1.1rem;
 }
 
-
+/* ===== PIED DE PAGE ===== */
 footer {
   background: #333;
   color: white;
@@ -156,8 +157,8 @@ footer {
   padding: 20px;
 }
 
-
-@media all (max-width: 600px) {
+/* ===== TÉLÉPHONE ===== */
+@media (max-width: 600px) {
   header {
     flex-direction: column;
     gap: 10px;
