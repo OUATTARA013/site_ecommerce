@@ -1,0 +1,171 @@
+ {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  background: #fffaf3;
+  line-height: 1.6;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #e67e00;
+  margin-bottom: 25px;
+}
+
+/* ===== EN-TÊTE ===== */
+header {
+  background: #e67e00;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+.accueil {
+  max-width: 100%;
+  background: linear-gradient(135deg, #f7a021, #e67e00);
+  color: white;
+  padding: 80px 20px;
+}
+
+.accueil h2 {
+  color: white;
+  font-size: 2.5rem;
+}
+
+.accueil p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+
+.bouton {
+  display: inline-block;
+  background: #1e8f4e;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.bouton:hover {
+  background: #166b3a;
+  transform: scale(1.05);
+}
+
+
+.plats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.plat {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding-bottom: 20px;
+  transition: 0.3s;
+}
+
+.plat:hover {
+  transform: translateY(-5px);
+}
+
+.plat img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.plat h3 {
+  margin: 15px 10px 8px;
+  color: #333;
+}
+
+.plat p {
+  padding: 0 15px;
+  font-size: 0.95rem;
+}
+
+.prix {
+  color: #1e8f4e;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+#commander {
+  background: #fff3e0;
+  max-width: 100%;
+}
+
+#commander ol {
+  display: inline-block;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+
+#contact p {
+  font-size: 1.1rem;
+}
+
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+
+@media all (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  nav a {
+    margin: 0 10px;
+  }
+  .accueil h2 {
+    font-size: 1.8rem;
+  }
+}
